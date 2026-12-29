@@ -1,0 +1,7 @@
+:root{color-scheme:light}
+body{margin:0;background:#f6f4ef;color:#1f2933;font:18px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:42rem;margin:0 auto;padding:4rem 1.25rem}
+h1{font-size:clamp(1.75rem,6vw,2.5rem);line-height:1.2;margin:0 0 1.5rem;text-wrap:balance}
+h2{font-size:1.25rem;margin:2rem 0 .5rem}
+a{color:#0b5c7a;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid #0b5c7a;outline-offset:3px}
